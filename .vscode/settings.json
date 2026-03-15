@@ -1,0 +1,5 @@
+{
+    "debug.enableStatusBarColor": false,
+    "python.analysis.inlayHints.variableTypes": true,
+    
+}
